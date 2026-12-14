@@ -1,0 +1,4 @@
+- [Timezone for dates](timezone-for-dates.md) — Europe/Berlin for every date and schedule the person sees
+- [Lint before commit](lint-before-commit.md) — run the linter before proposing a commit; CI rejects format-only failures
+- [Staging schema freeze](staging-schema-freeze.md) — no schema changes on example-app's staging until 2026-03-13 (release testing)
+- [On-call runbook](on-call-runbook.md) — where the team's runbook lives and what it covers
